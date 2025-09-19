@@ -1,0 +1,35 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Mt5Dashboard", "Mt5Dashboard.csproj", "{0072B102-F3C7-96DB-E948-F8F369639F24}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mt5Dashboard.Tests", "..\Mt5Dashboard.Tests\Mt5Dashboard.Tests.csproj", "{5C216FAE-2F57-4FD9-B6BA-EBA8CE34891F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{699B0503-1E0F-4FEA-B261-430B17922C8C}"
+	ProjectSection(SolutionItems) = preProject
+		README.md = README.md
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0072B102-F3C7-96DB-E948-F8F369639F24}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0072B102-F3C7-96DB-E948-F8F369639F24}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0072B102-F3C7-96DB-E948-F8F369639F24}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0072B102-F3C7-96DB-E948-F8F369639F24}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5C216FAE-2F57-4FD9-B6BA-EBA8CE34891F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5C216FAE-2F57-4FD9-B6BA-EBA8CE34891F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5C216FAE-2F57-4FD9-B6BA-EBA8CE34891F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5C216FAE-2F57-4FD9-B6BA-EBA8CE34891F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4008E86B-7904-4B6B-BBFA-4E705D4BAC68}
+	EndGlobalSection
+EndGlobal

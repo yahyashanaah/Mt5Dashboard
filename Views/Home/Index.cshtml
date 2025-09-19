@@ -1,0 +1,43 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+
+<div class="p-5 mb-4 bg-light rounded-3 shadow-sm">
+    <div class="container-fluid py-5">
+        <h1 class="display-5 fw-bold">Welcome to the MT5 Dashboard</h1>
+        <p class="col-md-8 fs-5">
+            This internal portal provides a quick overview of MT5 client accounts, including balances, equity, margin level,
+            and open trades. Use the dashboard to monitor client accounts easily.
+        </p>
+        <a asp-controller="Dashboard" asp-action="Index" class="btn btn-primary btn-lg">
+            Go to Dashboard
+        </a>
+    </div>
+</div>
+
+<div class="row text-center">
+    <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">Real-time Account Overview</h5>
+                <p class="card-text">View balances, equity, margin level and account status at a glance.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">Open Trades</h5>
+                <p class="card-text">Track open trades count and key trade information quickly.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">Clean Architecture</h5>
+                <p class="card-text">Built with ASP.NET Core MVC, services, and unit tests for maintainability.</p>
+            </div>
+        </div>
+    </div>
+</div>

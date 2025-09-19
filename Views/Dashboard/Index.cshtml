@@ -1,0 +1,52 @@
+﻿@model Mt5Dashboard.Models.DashboardViewModel
+
+@{
+    ViewData["Title"] = "MT5 Account Dashboard";
+}
+
+<h2 class="text-center my-4 text-primary">MT5 Account Dashboard</h2>
+
+@if (ViewBag.Error != null)
+{
+    <div class="alert alert-danger text-center">@ViewBag.Error</div>
+}
+else if (Model != null)
+{
+    <div class="card shadow-sm mx-auto" style="max-width: 600px;">
+        <div class="card-body">
+            <h5 class="card-title text-secondary mb-4">Account Overview</h5>
+            <ul class="list-group list-group-flush">
+                <li class="list-group-item d-flex justify-content-between">
+                    <strong>Account Number:</strong>
+                    <span>@Model.Account.AccountId</span>
+                </li>
+                <li class="list-group-item d-flex justify-content-between">
+                    <strong>Balance:</strong>
+                    <span class="text-success">@Model.Account.Balance.ToString("C")</span>
+                </li>
+                <li class="list-group-item d-flex justify-content-between">
+                    <strong>Equity:</strong>
+                    <span class="text-info">@Model.Account.Equity.ToString("C")</span>
+                </li>
+                <li class="list-group-item d-flex justify-content-between">
+                    <strong>Margin Level:</strong>
+                    <span>@Model.Account.MarginLevel.ToString("F2")%</span>
+                </li>
+                <li class="list-group-item d-flex justify-content-between">
+                    <strong>Open Trades Count:</strong>
+                    <span>@Model.OpenTradesCount</span>
+                </li>
+                <li class="list-group-item d-flex justify-content-between">
+                    <strong>Last Login:</strong>
+                    <span>@Model.Account.LastLogin.ToLocalTime().ToString("f")</span>
+                </li>
+                <li class="list-group-item d-flex justify-content-between">
+                    <strong>Status:</strong>
+                    <span class="@(Model.Account.Status == "Active" ? "text-success" : "text-danger")">
+                        @Model.Account.Status
+                    </span>
+                </li>
+            </ul>
+        </div>
+    </div>
+}
